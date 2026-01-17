@@ -1,0 +1,7 @@
+.claude
+.github
+summary/*
+product/*
+*.pdf
+*.epub
+*.txt
